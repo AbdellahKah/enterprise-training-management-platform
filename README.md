@@ -2,7 +2,11 @@
 
 [![CI](https://github.com/AbdellahKah/enterprise-training-management-platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AbdellahKah/enterprise-training-management-platform/actions/workflows/ci.yml)
 
+[![Release](https://img.shields.io/badge/Release-v1.0.0-2563eb)](https://github.com/AbdellahKah/enterprise-training-management-platform/releases/tag/v1.0.0)
+
 **43 local automated tests passed · React production build passed · PostgreSQL CI passed**
+
+[Release v1.0.0](https://github.com/AbdellahKah/enterprise-training-management-platform/releases/tag/v1.0.0) · [Static dashboard preview](https://abdellahkah.github.io/enterprise-training-management-platform/demo/) · [Validation evidence](docs/validation.md)
 
 An independent synthetic-data portfolio application covering training operations, data ingestion, constrained allocation and business intelligence. It is not a reproduction of any former employer's production application. All people, departments and training plans are fictional.
 
@@ -41,7 +45,7 @@ flowchart LR
 
 The deterministic synthetic benchmark has 48 employees, 12 sessions and 120 available seats. The greedy algorithm fills 110 seats (91.7%). The maximum-cardinality MILP also fills 110, with optimality certified by HiGHS. This means that no feasible allocation under the specified constraints can fill more seats in this benchmark; it does not prove fairness optimality or generalize to other scenarios. A separate regression case demonstrates improvement from one to two allocations. Existing bookings are fixed. Large candidate sets or an invalid solver result fall back to the greedy engine. See [rules](docs/allocation.md) and [validation](docs/validation.md).
 
-[Static synthetic dashboard preview](docs/demo/index.html) — download/open locally, or serve `/docs` through GitHub Pages. This preview is separate from the live Django/React app.
+[Hosted static synthetic dashboard preview](https://abdellahkah.github.io/enterprise-training-management-platform/demo/) — or [download the HTML source](docs/demo/index.html) and open locally. This preview is separate from the live Django/React app.
 
 ## Optional PostgreSQL
 
