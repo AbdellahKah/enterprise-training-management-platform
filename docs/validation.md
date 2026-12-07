@@ -21,3 +21,9 @@ For v0.2, all 20 existing standalone tests pass in the build environment. Python
 - Excel workbook opened successfully, formula-like text escaped; PDF generated successfully. Python compilation and TSX transpilation/syntax checks passed.
 - Static dashboard generated from the optimized synthetic scenario.
 - 14 Django API tests and three CI jobs are included, but final-release Django integration, full React production build, browser interactions and PostgreSQL have not run here because framework dependencies were unavailable. The user verified those v0.1 local checks except PostgreSQL; v0.1 browser allocation and rerun were successful.
+
+## Final local and remote acceptance — December 7, 2026
+
+- v1.0 local Linux installation: 29 standalone tests and 14 Django tests passed; migrations and schema checks passed; React/TypeScript production build succeeded.
+- Initial GitHub Actions workflow: backend, frontend and PostgreSQL jobs all passed. [Run evidence](https://github.com/AbdellahKah/enterprise-training-management-platform/actions/runs/47824893287).
+- Full browser acceptance for v1.0 and concurrent stress testing remain unverified. This is an unauthenticated loopback-only demonstration, not a production deployment.
