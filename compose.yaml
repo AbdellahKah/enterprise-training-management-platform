@@ -1,0 +1,18 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: demo
+      POSTGRES_DB: training_demo
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set a local demo password}
+    ports:
+      - '127.0.0.1:55433:5432'
+    volumes:
+      - training_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U demo -d training_demo']
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  training_data:
