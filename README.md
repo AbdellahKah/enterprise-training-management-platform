@@ -1,5 +1,9 @@
 # Enterprise Training Management Platform
 
+[![CI](https://github.com/AbdellahKah/enterprise-training-management-platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AbdellahKah/enterprise-training-management-platform/actions/workflows/ci.yml)
+
+**43 local automated tests passed · React production build passed · PostgreSQL CI passed**
+
 An independent synthetic-data portfolio application covering training operations, data ingestion, constrained allocation and business intelligence. It is not a reproduction of any former employer's production application. All people, departments and training plans are fictional.
 
 ## Features
@@ -41,7 +45,7 @@ The deterministic synthetic benchmark has 48 employees, 12 sessions and 120 avai
 
 ## Optional PostgreSQL
 
-Use a fresh disposable demo database. Set `POSTGRES_PASSWORD` to a local demo value, run `docker compose up -d --wait`, and export `POSTGRES_HOST=127.0.0.1`, `POSTGRES_PORT=55433`, `POSTGRES_DB=training_demo`, `POSTGRES_USER=demo` and the same password before migration or testing. `run_local.sh` intentionally forces SQLite. The PostgreSQL CI job is configured; final integration has not been executed here.
+Use a fresh disposable demo database. Set `POSTGRES_PASSWORD` to a local demo value, run `docker compose up -d --wait`, and export `POSTGRES_HOST=127.0.0.1`, `POSTGRES_PORT=55433`, `POSTGRES_DB=training_demo`, `POSTGRES_USER=demo` and the same password before migration or testing. `run_local.sh` intentionally forces SQLite. The initial PostgreSQL CI job passed remotely, together with the backend and frontend jobs. See the [verified workflow](https://github.com/AbdellahKah/enterprise-training-management-platform/actions/runs/47824893287).
 
 ## Scope and limits
 
